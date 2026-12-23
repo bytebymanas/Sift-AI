@@ -1,59 +1,73 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07061c"/><stop offset="1" stop-color="#121047"/></linearGradient>
-    <linearGradient id="fun" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b7bff" stop-opacity=".55"/><stop offset="1" stop-color="#20BEFF" stop-opacity=".95"/></linearGradient></defs>
-<rect width="1200" height="330" rx="18" fill="url(#bg)"/>
-<path d="M50 70 L1150 105 L1150 135 L50 170 Z" fill="url(#fun)" fill-opacity=".38"/>
-<path d="M50 70 L1150 105 M50 170 L1150 135" stroke="#20BEFF" stroke-opacity=".6" stroke-width="1.5" fill="none"/>
-<circle cx="129" cy="120" r="21" fill="#0a0820" stroke="#ffb547" stroke-width="2.5"/>
-<text x="129" y="127" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#fff">1</text>
-<text x="129" y="222" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#ffffff">Sources</text>
-<text x="129" y="246" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9c6f5">NewsData + RSS</text>
-<text x="129" y="266" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#9a97d6">wide net</text>
-<rect x="100" y="282" width="57" height="20" rx="10" fill="#ffb547" fill-opacity=".16" stroke="#ffb547" stroke-opacity=".9"/>
-<text x="129" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.5" fill="#ffb547">PYTHON</text>
-<circle cx="286" cy="120" r="21" fill="#0a0820" stroke="#ffb547" stroke-width="2.5"/>
-<text x="286" y="127" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#fff">2</text>
-<text x="286" y="222" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#ffffff">Pre-filter</text>
-<text x="286" y="246" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9c6f5">date · URL · dupes</text>
-<text x="286" y="266" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#9a97d6">before any download</text>
-<rect x="257" y="282" width="57" height="20" rx="10" fill="#ffb547" fill-opacity=".16" stroke="#ffb547" stroke-opacity=".9"/>
-<text x="286" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.5" fill="#ffb547">PYTHON</text>
-<circle cx="443" cy="120" r="21" fill="#0a0820" stroke="#ffb547" stroke-width="2.5"/>
-<text x="443" y="127" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#fff">3</text>
-<text x="443" y="222" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#ffffff">Scrape &amp; clean</text>
-<text x="443" y="246" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9c6f5">extract · strip ads</text>
-<text x="443" y="266" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#9a97d6">text is final</text>
-<rect x="414" y="282" width="57" height="20" rx="10" fill="#ffb547" fill-opacity=".16" stroke="#ffb547" stroke-opacity=".9"/>
-<text x="443" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.5" fill="#ffb547">PYTHON</text>
-<circle cx="600" cy="120" r="21" fill="#0a0820" stroke="#20BEFF" stroke-width="2.5"/>
-<text x="600" y="127" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#fff">4</text>
-<text x="600" y="222" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#ffffff">Score each</text>
-<text x="600" y="246" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9c6f5">5 criteria per article</text>
-<text x="600" y="266" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#9a97d6">one at a time</text>
-<rect x="575" y="282" width="50" height="20" rx="10" fill="#20BEFF" fill-opacity=".16" stroke="#20BEFF" stroke-opacity=".9"/>
-<text x="600" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.5" fill="#20BEFF">MODEL</text>
-<circle cx="757" cy="120" r="21" fill="#0a0820" stroke="#b58cff" stroke-width="2.5"/>
-<text x="757" y="127" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#fff">5</text>
-<text x="757" y="222" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#ffffff">Compare top 3</text>
-<text x="757" y="246" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9c6f5">side by side</text>
-<text x="757" y="266" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#9a97d6">weights decide</text>
-<rect x="700" y="282" width="115" height="20" rx="10" fill="#b58cff" fill-opacity=".16" stroke="#b58cff" stroke-opacity=".9"/>
-<text x="757" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.5" fill="#b58cff">MODEL + PYTHON</text>
-<circle cx="914" cy="120" r="21" fill="#0a0820" stroke="#b58cff" stroke-width="2.5"/>
-<text x="914" y="127" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#fff">6</text>
-<text x="914" y="222" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#ffffff">Strip ads</text>
-<text x="914" y="246" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9c6f5">model lists, code cuts</text>
-<text x="914" y="266" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#9a97d6">fails open</text>
-<rect x="857" y="282" width="115" height="20" rx="10" fill="#b58cff" fill-opacity=".16" stroke="#b58cff" stroke-opacity=".9"/>
-<text x="914" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.5" fill="#b58cff">MODEL + PYTHON</text>
-<circle cx="1071" cy="120" r="21" fill="#0a0820" stroke="#ffb547" stroke-width="2.5"/>
-<text x="1071" y="127" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#fff">7</text>
-<text x="1071" y="222" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#ffffff">Inbox</text>
-<text x="1071" y="246" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c9c6f5">email + PDF · BCC</text>
-<text x="1071" y="266" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#9a97d6">takeaways + word</text>
-<rect x="1043" y="282" width="57" height="20" rx="10" fill="#ffb547" fill-opacity=".16" stroke="#ffb547" stroke-opacity=".9"/>
-<text x="1071" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.5" fill="#ffb547">PYTHON</text>
-<text x="50" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#ffffff" fill-opacity=".6">MANY STORIES</text>
-<text x="1150" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#20BEFF">ONE ARTICLE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 380" width="1400" height="380" role="img" aria-labelledby="title desc">
+<title id="title">Sift AI seven-stage news pipeline</title>
+<desc id="desc">Sources, metadata pre-filter, scrape and clean, score each article, compare the top three, strip ads, then email and PDF delivery.</desc>
+<defs><linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0E1110"/><stop offset="1" stop-color="#151A16"/></linearGradient></defs>
+<style>.flow{animation:f 1.6s linear infinite}@keyframes f{to{stroke-dashoffset:-52}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="1400" height="380" rx="28" fill="url(#back)" />
+<text x="52" y="54" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2.2" text-anchor="start" >THE DAILY SIGNAL  /  FROM MANY STORIES TO ONE</text>
+<text x="1348" y="54" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" text-anchor="end" >7 STAGES</text>
+<path d="M130 134H1270" stroke="#343D36" stroke-width="3"/>
+<path class="flow" d="M130 134H1270" stroke="#D0FA64" stroke-width="3" stroke-dasharray="4 22" stroke-linecap="round"/>
+<rect x="45" y="92" width="170" height="212" rx="18" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<circle cx="130" cy="134" r="19" fill="#202722" stroke="#A8B1A9" stroke-width="2" />
+<text x="130" y="139" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle" >01</text>
+<text x="130" y="188" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="0.5" text-anchor="middle" >SOURCES</text>
+<text x="130" y="220" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="650" letter-spacing="0" text-anchor="middle" >News + RSS</text>
+<text x="130" y="254" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >NewsData topics</text>
+<text x="130" y="274" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >+ editorial feeds</text>
+<rect x="235" y="92" width="170" height="212" rx="18" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<path d="M215 134h20" stroke="#D0FA64" stroke-width="2" opacity=".5"/>
+<circle cx="320" cy="134" r="19" fill="#202722" stroke="#A8B1A9" stroke-width="2" />
+<text x="320" y="139" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle" >02</text>
+<text x="320" y="188" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="0.5" text-anchor="middle" >PRE-FILTER</text>
+<text x="320" y="220" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="650" letter-spacing="0" text-anchor="middle" >Metadata first</text>
+<text x="320" y="254" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >Drops stale, video</text>
+<text x="320" y="274" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >and repeat stories</text>
+<rect x="425" y="92" width="170" height="212" rx="18" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<path d="M405 134h20" stroke="#D0FA64" stroke-width="2" opacity=".5"/>
+<circle cx="510" cy="134" r="19" fill="#202722" stroke="#A8B1A9" stroke-width="2" />
+<text x="510" y="139" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle" >03</text>
+<text x="510" y="188" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="0.5" text-anchor="middle" >CLEAN TEXT</text>
+<text x="510" y="220" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="650" letter-spacing="0" text-anchor="middle" >Scrape + strip</text>
+<text x="510" y="254" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >Fallback extractor,</text>
+<text x="510" y="274" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >paywall checks</text>
+<rect x="615" y="92" width="170" height="212" rx="18" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<path d="M595 134h20" stroke="#D0FA64" stroke-width="2" opacity=".5"/>
+<circle cx="700" cy="134" r="19" fill="#D0FA64" stroke="#D0FA64" stroke-width="2" />
+<text x="700" y="139" fill="#0E1110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle" >04</text>
+<text x="700" y="188" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="0.5" text-anchor="middle" >SCORE</text>
+<text x="700" y="220" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="650" letter-spacing="0" text-anchor="middle" >One by one</text>
+<text x="700" y="254" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >Five criteria</text>
+<text x="700" y="274" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >for each article</text>
+<rect x="805" y="92" width="170" height="212" rx="18" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<path d="M785 134h20" stroke="#D0FA64" stroke-width="2" opacity=".5"/>
+<circle cx="890" cy="134" r="19" fill="#202722" stroke="#D0FA64" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="890" y="139" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle" >05</text>
+<text x="890" y="188" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="0.5" text-anchor="middle" >COMPARE</text>
+<text x="890" y="220" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="650" letter-spacing="0" text-anchor="middle" >Top 3</text>
+<text x="890" y="254" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >Side by side,</text>
+<text x="890" y="274" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >Python averages</text>
+<rect x="995" y="92" width="170" height="212" rx="18" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<path d="M975 134h20" stroke="#D0FA64" stroke-width="2" opacity=".5"/>
+<circle cx="1080" cy="134" r="19" fill="#202722" stroke="#D0FA64" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="1080" y="139" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle" >06</text>
+<text x="1080" y="188" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="0.5" text-anchor="middle" >STRIP ADS</text>
+<text x="1080" y="220" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="650" letter-spacing="0" text-anchor="middle" >Model points</text>
+<text x="1080" y="254" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >Python deletes</text>
+<text x="1080" y="274" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >flagged lines</text>
+<rect x="1185" y="92" width="170" height="212" rx="18" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<path d="M1165 134h20" stroke="#D0FA64" stroke-width="2" opacity=".5"/>
+<circle cx="1270" cy="134" r="19" fill="#202722" stroke="#A8B1A9" stroke-width="2" />
+<text x="1270" y="139" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="middle" >07</text>
+<text x="1270" y="188" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="0.5" text-anchor="middle" >INBOX</text>
+<text x="1270" y="220" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="650" letter-spacing="0" text-anchor="middle" >Email + PDF</text>
+<text x="1270" y="254" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >Sent in BCC,</text>
+<text x="1270" y="274" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="middle" >one story, ready</text>
+<circle cx="60" cy="343" r="8" fill="#202722" stroke="#A8B1A9" stroke-width="2" />
+<text x="76" y="348" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start" >Python</text>
+<circle cx="160" cy="343" r="8" fill="#D0FA64" />
+<text x="176" y="348" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start" >Model</text>
+<circle cx="256" cy="343" r="8" fill="#202722" stroke="#D0FA64" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="272" y="348" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start" >Model proposes, Python decides</text>
+<text x="1348" y="348" fill="#F3F5EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.1" text-anchor="end" >THE ARTICLE IS NEVER REWRITTEN BY A MODEL.</text>
 </svg>

@@ -1,45 +1,71 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07061c"/><stop offset="1" stop-color="#121047"/></linearGradient><linearGradient id="pr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#20BEFF"/></linearGradient></defs>
-<rect width="1200" height="400" rx="18" fill="url(#bg)"/>
-<text x="48" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#ffffff" fill-opacity=".6">MODEL_CHAINS · FIRST CHOICE, THEN BACKUPS</text>
-<text x="48" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#fff">Scorer</text>
-<text x="48" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9a97d6">rates every candidate</text>
-<rect x="330" y="76" width="122" height="36" rx="18" fill="url(#pr)"/><text x="391" y="99" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#0a0820">gemma4:12b</text>
-<text x="466" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ffb547">if it fails</text>
-<path d="M556 94 h26 m-6 -5 l6 5 l-6 5" stroke="#ffb547" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="598.0" y="76" width="122" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-dasharray="4 4"/><text x="659" y="99" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#d9d7ff">gemma4:e4b</text>
-<text x="48" y="146" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#fff">Selector</text>
-<text x="48" y="164" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9a97d6">compares the finalists</text>
-<rect x="330" y="130" width="122" height="36" rx="18" fill="url(#pr)"/><text x="391" y="153" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#0a0820">gemma4:26b</text>
-<text x="466" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ffb547">if it fails</text>
-<path d="M556 148 h26 m-6 -5 l6 5 l-6 5" stroke="#ffb547" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="598.0" y="130" width="122" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-dasharray="4 4"/><text x="659" y="153" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#d9d7ff">gemma4:12b</text>
-<text x="734" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ffb547">if it fails</text>
-<path d="M824 148 h26 m-6 -5 l6 5 l-6 5" stroke="#ffb547" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="866.0" y="130" width="122" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-dasharray="4 4"/><text x="927" y="153" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#d9d7ff">gemma4:e4b</text>
-<text x="48" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#fff">Ad spotter</text>
-<text x="48" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9a97d6">finds leftover ads</text>
-<rect x="330" y="184" width="122" height="36" rx="18" fill="url(#pr)"/><text x="391" y="207" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#0a0820">gemma4:12b</text>
-<text x="466" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ffb547">if it fails</text>
-<path d="M556 202 h26 m-6 -5 l6 5 l-6 5" stroke="#ffb547" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="598.0" y="184" width="122" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-dasharray="4 4"/><text x="659" y="207" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#d9d7ff">gemma4:e4b</text>
-<text x="48" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#fff">Vocab picker</text>
-<text x="48" y="272" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9a97d6">chooses the word</text>
-<rect x="330" y="238" width="122" height="36" rx="18" fill="url(#pr)"/><text x="391" y="261" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#0a0820">gemma4:12b</text>
-<text x="466" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ffb547">if it fails</text>
-<path d="M556 256 h26 m-6 -5 l6 5 l-6 5" stroke="#ffb547" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="598.0" y="238" width="122" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-dasharray="4 4"/><text x="659" y="261" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#d9d7ff">gemma4:e4b</text>
-<text x="48" y="308" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#fff">Vocab coach</text>
-<text x="48" y="326" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9a97d6">explains it, blind to the article</text>
-<rect x="330" y="292" width="122" height="36" rx="18" fill="url(#pr)"/><text x="391" y="315" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#0a0820">gemma4:e4b</text>
-<text x="466" y="315" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ffb547">if it fails</text>
-<path d="M556 310 h26 m-6 -5 l6 5 l-6 5" stroke="#ffb547" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="598.0" y="292" width="122" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-dasharray="4 4"/><text x="659" y="315" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#d9d7ff">gemma4:12b</text>
-<text x="48" y="362" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#fff">Takeaways</text>
-<text x="48" y="380" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9a97d6">pulls the key facts</text>
-<rect x="330" y="346" width="122" height="36" rx="18" fill="url(#pr)"/><text x="391" y="369" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#0a0820">gemma4:e4b</text>
-<text x="466" y="369" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ffb547">if it fails</text>
-<path d="M556 364 h26 m-6 -5 l6 5 l-6 5" stroke="#ffb547" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="598.0" y="346" width="122" height="36" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-dasharray="4 4"/><text x="659" y="369" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#d9d7ff">gemma4:12b</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 756" width="1200" height="756" role="img" aria-labelledby="title desc">
+<title id="title">Sift AI model fallback chains</title>
+<desc id="desc">Ordered model chains for six tasks: scorer, selector, ad spotter, vocabulary picker, vocabulary explainer and takeaways. A backup runs after two failed attempts.</desc>
+<defs><linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0E1110"/><stop offset="1" stop-color="#151A16"/></linearGradient></defs>
+
+<rect x="0" y="0" width="1200" height="756" rx="28" fill="url(#back)" />
+<text x="48" y="54" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2.2" text-anchor="start" >MODEL CHAINS  /  ORDERED BACKUPS</text>
+<text x="1152" y="54" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" text-anchor="end" >BACKUP ON FAILURE</text>
+<text x="366" y="100" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.8" text-anchor="start" >PRIMARY</text>
+<text x="626" y="100" fill="#879287" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.8" text-anchor="start" >BACKUP 1</text>
+<text x="886" y="100" fill="#879287" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.8" text-anchor="start" >BACKUP 2</text>
+<rect x="48" y="116" width="1104" height="80" rx="16" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<text x="72" y="151" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" text-anchor="start" >SCORER</text>
+<text x="72" y="175" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start" >Rates each article alone</text>
+<rect x="350" y="130" width="220" height="52" rx="12" fill="#202722" stroke="#D0FA64" stroke-width="1.7" />
+<circle cx="370" cy="156" r="4" fill="#D0FA64" />
+<text x="386" y="162" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:12b</text>
+<rect x="610" y="130" width="220" height="52" rx="12" fill="#202722" stroke="#343D36" stroke-width="1.2" />
+<text x="646" y="162" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:e4b</text>
+<text x="590" y="162" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="0" text-anchor="middle" >→</text>
+<rect x="48" y="208" width="1104" height="80" rx="16" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<text x="72" y="243" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" text-anchor="start" >SELECTOR</text>
+<text x="72" y="267" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start" >Compares the finalists</text>
+<rect x="350" y="222" width="220" height="52" rx="12" fill="#202722" stroke="#D0FA64" stroke-width="1.7" />
+<circle cx="370" cy="248" r="4" fill="#D0FA64" />
+<text x="386" y="254" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:26b</text>
+<rect x="610" y="222" width="220" height="52" rx="12" fill="#202722" stroke="#343D36" stroke-width="1.2" />
+<text x="646" y="254" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:12b</text>
+<text x="590" y="254" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="0" text-anchor="middle" >→</text>
+<rect x="870" y="222" width="220" height="52" rx="12" fill="#202722" stroke="#343D36" stroke-width="1.2" />
+<text x="906" y="254" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:e4b</text>
+<text x="850" y="254" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="0" text-anchor="middle" >→</text>
+<rect x="48" y="300" width="1104" height="80" rx="16" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<text x="72" y="335" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" text-anchor="start" >AD SPOTTER</text>
+<text x="72" y="359" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start" >Points at promo lines</text>
+<rect x="350" y="314" width="220" height="52" rx="12" fill="#202722" stroke="#D0FA64" stroke-width="1.7" />
+<circle cx="370" cy="340" r="4" fill="#D0FA64" />
+<text x="386" y="346" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:12b</text>
+<rect x="610" y="314" width="220" height="52" rx="12" fill="#202722" stroke="#343D36" stroke-width="1.2" />
+<text x="646" y="346" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:e4b</text>
+<text x="590" y="346" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="0" text-anchor="middle" >→</text>
+<rect x="48" y="392" width="1104" height="80" rx="16" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<text x="72" y="427" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" text-anchor="start" >VOCAB PICKER</text>
+<text x="72" y="451" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start" >Picks one useful word</text>
+<rect x="350" y="406" width="220" height="52" rx="12" fill="#202722" stroke="#D0FA64" stroke-width="1.7" />
+<circle cx="370" cy="432" r="4" fill="#D0FA64" />
+<text x="386" y="438" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:12b</text>
+<rect x="610" y="406" width="220" height="52" rx="12" fill="#202722" stroke="#343D36" stroke-width="1.2" />
+<text x="646" y="438" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:e4b</text>
+<text x="590" y="438" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="0" text-anchor="middle" >→</text>
+<rect x="48" y="484" width="1104" height="80" rx="16" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<text x="72" y="519" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" text-anchor="start" >VOCAB EXPLAINER</text>
+<text x="72" y="543" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start" >Explains that word</text>
+<rect x="350" y="498" width="220" height="52" rx="12" fill="#202722" stroke="#D0FA64" stroke-width="1.7" />
+<circle cx="370" cy="524" r="4" fill="#D0FA64" />
+<text x="386" y="530" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:e4b</text>
+<rect x="610" y="498" width="220" height="52" rx="12" fill="#202722" stroke="#343D36" stroke-width="1.2" />
+<text x="646" y="530" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:12b</text>
+<text x="590" y="530" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="0" text-anchor="middle" >→</text>
+<rect x="48" y="576" width="1104" height="80" rx="16" fill="#171C19" stroke="#343D36" stroke-width="1.2" />
+<text x="72" y="611" fill="#D0FA64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" text-anchor="start" >TAKEAWAYS</text>
+<text x="72" y="635" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start" >Summarises key facts</text>
+<rect x="350" y="590" width="220" height="52" rx="12" fill="#202722" stroke="#D0FA64" stroke-width="1.7" />
+<circle cx="370" cy="616" r="4" fill="#D0FA64" />
+<text x="386" y="622" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:e4b</text>
+<rect x="610" y="590" width="220" height="52" rx="12" fill="#202722" stroke="#343D36" stroke-width="1.2" />
+<text x="646" y="622" fill="#F3F5EF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="650" letter-spacing="0" text-anchor="start" >gemma4:12b</text>
+<text x="590" y="622" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="0" text-anchor="middle" >→</text>
+<text x="48" y="702" fill="#A8B1A9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start" >Each model gets two attempts (error, timeout or invalid output) before the next takes over.</text>
+<text x="48" y="728" fill="#879287" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start" >Models that are not installed are skipped.</text>
 </svg>
