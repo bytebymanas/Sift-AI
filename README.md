@@ -16,13 +16,26 @@ Sift AI gathers reporting and editorials across your topics, scores each article
 
 ## Your daily brief
 
-Sift AI is a configurable AI news aggregator and daily news digest pipeline powered by open models. Rather than asking a model to rewrite an article, it discovers stories, extracts and cleans the source text with Python, then uses models to evaluate the reporting and explain why a story is worth your time.
+<table width="100%">
+<tr>
+<td width="58%" valign="middle">
 
-<p align="center"><img src="assets/email-preview.svg" alt="Graphite and lime visual concept for a Sift AI daily email, with a selected story, takeaways, and a vocabulary card" width="620" /></p>
+Sift AI is a personal AI news brief and daily digest. It discovers stories on your topics, cleans the source text with Python, and uses open models to select one strong article.
 
-The email can include the reason a story was selected, factual takeaways, a vocabulary lesson, estimated reading time, a link to the original, and an attached print-ready PDF. Multiple recipients are placed in BCC, and delivery includes a plain-text version. The image is a visual concept; the current email generator lives in the notebook.
+Your brief can include why the story was chosen, key takeaways, a vocabulary note, reading time, a source link, and a print-ready PDF. Multiple recipients are sent in BCC.
 
-> **The source article is not rewritten.** Python extracts and cleans the text. Models score it and identify optional supporting material; Python applies the changes.
+**The source article is never rewritten.** Models score and explain it; Python keeps the article text intact.
+
+<sub>The image is a visual concept. The current email generator lives in the notebook.</sub>
+
+</td>
+<td width="42%" align="right" valign="middle">
+
+<img src="assets/email-preview.svg" alt="Compact graphite and lime concept for a Sift AI email, showing one selected story, takeaways, and a vocabulary card" width="320" />
+
+</td>
+</tr>
+</table>
 
 ## How Sift AI works
 
